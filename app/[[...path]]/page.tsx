@@ -216,7 +216,7 @@ function Home() {
         <section className="pair">
           <div>
             <h2>Recent opportunities</h2>
-            <LiveJobs initial={board} compact />
+            <LiveJobs initial={board} renderedAt={Date.now()} compact />
             <Action to="opportunities">Explore opportunities</Action>
             <p><a className="action" href={advisor}>AI Career Advisor ↗</a></p>
           </div>
@@ -354,7 +354,7 @@ export default async function Page({ params }: Props) {
           <h2>Career advice from 80,000 Hours</h2>
           <p>Start with the <a href="https://80000hours.org/career-guide/">career guide</a>, use the <a href="https://80000hours.org/career-planning/">career planning template</a> to compare your options, or read <a href="https://80000hours.org/career-guide/how-to-get-a-job/">how to get a job</a> when you’re ready to apply.</p>
           <h2>Job openings</h2>
-          <LiveJobs initial={board} />
+          <LiveJobs initial={board} renderedAt={Date.now()} />
         </>
       )}
       {key === "ecosystem" && (
