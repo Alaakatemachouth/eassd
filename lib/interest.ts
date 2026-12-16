@@ -35,9 +35,9 @@ export async function submitInterest(request: Request, base: string, inbox?: str
   if (!inbox) return fail(503);
   const source = new URL("/get-involved", origin).href;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(),15000);
+  const timer = setTimeout(() => controller.abort(),95000);
   try {
-    const result = await fetch("https://formsubmit.co/ajax/" + inbox, {
+    const result = await fetch("https://formsubmit.co/ajax/" + inbox.trim(), {
       method:"POST", signal:controller.signal,
       headers:{"Content-Type":"application/json", Accept:"application/json", Referer:source, Origin:origin},
       body:JSON.stringify({
@@ -51,10 +51,16 @@ export async function submitInterest(request: Request, base: string, inbox?: str
     if (result.ok && (reply.success === true || reply.success === "true") &&
         !/activat|confirm your email/i.test(reply.message || "")) return Response.json({ok:true});
     if (/activat|confirm your email/i.test(reply.message || "")) return fail(503);
-  } catch {
-    return fail(controller.signal.aborted ? 504 : 502);
+    const message = String(reply.message || "");
+    const reason = /captcha|spam|bot/i.test(message) ? "verification" :
+      /domain|origin|url|originating|referer/i.test(message) ? "origin" :
+      /email|address/i.test(message) ? "address" :
+      /limit|frequen|wait|too many/i.test(message) ? "busy" : "declined";
+    return Response.json({ok:false,providerStatus:result.status,reason},{status:502});
+  } catch (error) {
+    const reason = controller.signal.aborted ? "timeout" : error instanceof TypeError ? "network" : "unavailable";
+    return Response.json({ok:false,reason},{status:controller.signal.aborted ? 504 : 502});
   } finally {
     clearTimeout(timer);
   }
-  return fail(502);
 }
