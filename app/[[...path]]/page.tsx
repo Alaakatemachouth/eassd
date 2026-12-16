@@ -172,9 +172,10 @@ function Home() {
               <br /> the <em>most good?</em>
             </h1>
             <p>
-              We’re an independent community in South Sudan. We use evidence to
-              ask where our time, skills and money can do the most to reduce
-              poverty, improve learning and help people live longer.
+              South Sudan can realise its potential through the choices we make
+              together, from our homes and communities to the national parliament.
+              At EASSD, we use evidence to ask how each of us can help more
+              children learn, more families escape poverty and more people live longer.
             </p>
             <div className="flex flex-wrap gap-4">
               <a className="btn" href="/get-involved">

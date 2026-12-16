@@ -13,6 +13,20 @@ try {
     await page.goto("/");
     const firstThree=["EASSD","The Diaspora Multiplier","Impact Without a Paycheck"];
     assert.deepEqual(await page.locator(".card h3").allTextContents(),firstThree);
+    if (width === 1440) {
+      const active = page.locator(".indicators [aria-pressed=true]");
+      const pause = page.getByRole("button",{name:"Pause chart rotation"});
+      await pause.waitFor();
+      await page.evaluate(()=>document.fonts.ready);
+      const height = await page.locator(".hero").evaluate(el=>el.offsetHeight);
+      for (const label of ["Poverty","Literacy","Health","Schooling"]) {
+        await active.filter({hasText:label}).waitFor({timeout:12000});
+        assert.equal(await page.locator(".hero").evaluate(el=>el.offsetHeight),height);
+      }
+      await pause.click();
+      await page.getByRole("button",{name:"Start chart rotation"}).click();
+      await pause.waitFor();
+    }
     for (const [label, file] of Object.entries({
       Schooling:"schooling", Poverty:"poverty", Literacy:"literacy", Health:"life-expectancy"
     })) {
@@ -22,7 +36,7 @@ try {
       await link.waitFor();
       assert.equal(await button.getAttribute("aria-pressed"), "true");
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-      const widths = await page.locator(".comparisons li > div").evaluateAll(rows=>rows.map(r=>r.clientWidth));
+      const widths = await page.locator(".comparisons:visible li > div").evaluateAll(rows=>rows.map(r=>r.clientWidth));
       assert(widths.length >= 2 && widths.every(w=>w>0 && w===widths[0]));
       assert((await page.request.head(await link.getAttribute("href"))).ok());
     }

@@ -185,6 +185,18 @@ nav .btn {
   border-color: var(--teal);
   color: var(--teal);
 }
+.indicators .chart-toggle {
+  min-width: 28px;
+  color: var(--teal);
+}
+/* Reserve the tallest chart's space so the rest of the page stays still. */
+.chart-stack { display: grid; }
+.chart-stack figure {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+}
+.chart-stack figure[aria-hidden=true] { visibility: hidden; }
 .evidence figcaption {
   display: flex;
   align-items: center;

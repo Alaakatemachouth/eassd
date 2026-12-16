@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { useEffect, useState } from "react";
+import { ArrowUpRight, Pause, Play } from "lucide-react";
 
 // Rounded readings from the supplied Our World in Data charts in public/charts.
 // Each comparison uses the same year, except for the two South Sudan poverty surveys.
@@ -42,38 +42,63 @@ const indicators = [
 
 export function SouthSudanCharts() {
   const [index, select] = useState(0);
-  const chart = indicators[index];
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setPlaying(!motion.matches);
+    const stop = () => { if (motion.matches) setPlaying(false); };
+    motion.addEventListener("change", stop);
+    return () => motion.removeEventListener("change", stop);
+  }, []);
+  useEffect(() => {
+    if (!playing) return;
+    const timer = window.setInterval(() => {
+      if (!document.hidden) select(current => (current + 1) % indicators.length);
+    }, 7000);
+    return () => window.clearInterval(timer);
+  }, [playing]);
+  const control = playing ? "Pause chart rotation" : "Start chart rotation";
   return (
     <aside className="evidence" aria-label="South Sudan in numbers">
       <div className="indicators" role="group" aria-label="Choose a measure">
         {indicators.map(({label}, i) => (
           <button type="button" key={label} aria-pressed={index === i}
-            onClick={() => select(i)}>{label}</button>
+            onFocus={() => setPlaying(false)}
+            onClick={() => { select(i); setPlaying(false); }}>{label}</button>
+        ))}
+        <button type="button" className="chart-toggle" title={control} aria-label={control}
+          onClick={() => setPlaying(value => !value)}>
+          {playing ? <Pause size={16} aria-hidden /> : <Play size={16} aria-hidden />}
+        </button>
+      </div>
+      <div className="chart-stack" aria-live={playing ? "off" : "polite"} aria-atomic="true">
+        {indicators.map((chart, i) => (
+          <figure key={chart.file} aria-hidden={i !== index}>
+            <figcaption>
+              <strong>{chart.headline}</strong>
+              <span>{chart.context}</span>
+            </figcaption>
+            <ul className="comparisons">
+              {chart.rows.map(([name, value]) => (
+                <li key={name}>
+                  <span>{name}</span>
+                  <div aria-hidden="true"><div style={{width: (100 * value / chart.max) + "%"}} /></div>
+                  <span>{value}{chart.unit}</span>
+                </li>
+              ))}
+            </ul>
+            <p>{chart.question}</p>
+            <div className="chart-source">
+              <span>{chart.source} via Our World in Data · Rounded</span>
+              <a href={"/charts/" + chart.file + ".png"} target="_blank" rel="noopener"
+                onFocus={() => setPlaying(false)}
+                aria-label={"Open full " + chart.label.toLowerCase() + " chart and sources in a new tab"}>
+                Full chart <ArrowUpRight size={15} aria-hidden />
+              </a>
+            </div>
+          </figure>
         ))}
       </div>
-      <figure aria-live="polite" aria-atomic="true">
-        <figcaption>
-          <strong>{chart.headline}</strong>
-          <span>{chart.context}</span>
-        </figcaption>
-        <ul className="comparisons">
-          {chart.rows.map(([name, value]) => (
-            <li key={name}>
-              <span>{name}</span>
-              <div aria-hidden="true"><div style={{width: (100 * value / chart.max) + "%"}} /></div>
-              <span>{value}{chart.unit}</span>
-            </li>
-          ))}
-        </ul>
-        <p>{chart.question}</p>
-        <div className="chart-source">
-          <span>{chart.source} via Our World in Data · Rounded</span>
-          <a href={"/charts/" + chart.file + ".png"} target="_blank" rel="noopener"
-            aria-label={"Open full " + chart.label.toLowerCase() + " chart and sources in a new tab"}>
-            Full chart <ArrowUpRight size={15} aria-hidden />
-          </a>
-        </div>
-      </figure>
     </aside>
   );
 }
