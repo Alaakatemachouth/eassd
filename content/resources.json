@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Effective Altruism",
+    "url": "https://www.effectivealtruism.org/",
+    "description": "Start with the core ideas and explore questions about doing good.",
+    "approved": true
+  },
+  {
+    "title": "80,000 Hours",
+    "url": "https://80000hours.org/",
+    "description": "Read career research and compare paths into work on pressing problems.",
+    "approved": true
+  },
+  {
+    "title": "GiveWell",
+    "url": "https://www.givewell.org/",
+    "description": "See how researchers evaluate charities and estimate what donations achieve.",
+    "approved": true
+  },
+  {
+    "title": "EA Funds",
+    "url": "https://funds.effectivealtruism.org/",
+    "description": "Explore grantmaking priorities and funding routes for new projects.",
+    "approved": true
+  },
+  {
+    "title": "EA Forum",
+    "url": "https://forum.effectivealtruism.org/",
+    "description": "Read working papers, ask questions and follow debates.",
+    "approved": true
+  },
+  {
+    "title": "Probably Good",
+    "url": "https://probablygood.org/",
+    "description": "Find career advice across a wide range of fields.",
+    "approved": true
+  },
+  {
+    "title": "Rethink Priorities",
+    "url": "https://rethinkpriorities.org/",
+    "description": "Study research that informs policy and funding decisions.",
+    "approved": true
+  },
+  {
+    "title": "EA Global",
+    "url": "https://www.eaglobal.org/",
+    "description": "Find conferences for exchanging ideas and meeting other practitioners.",
+    "approved": true
+  },
+  {
+    "title": "Centre for Effective Altruism",
+    "url": "https://www.centreforeffectivealtruism.org/",
+    "description": "Explore community programmes and support for local groups.",
+    "approved": true
+  },
+  {
+    "title": "Animal Advocacy Careers",
+    "url": "https://www.animaladvocacycareers.org/",
+    "description": "Explore training and career paths that improve animal welfare.",
+    "approved": true
+  },
+  {
+    "title": "80,000 Hours job board",
+    "url": "https://jobs.80000hours.org/",
+    "description": "Search curated roles by skills and location.",
+    "approved": true
+  },
+  {
+    "title": "80,000 Hours career guide",
+    "url": "https://80000hours.org/career-guide/",
+    "description": "Work through exercises to make a career plan.",
+    "approved": true
+  }
+]

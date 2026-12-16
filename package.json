@@ -1,0 +1,32 @@
+{
+  "name": "eassd",
+  "private": true,
+  "scripts": {
+    "refresh:jobs": "node refresh-jobs.mjs",
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start",
+    "build:pages": "node build-pages.mjs",
+    "test": "node check-interest.mjs && node check-learn.mjs && node check-openings.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19",
+    "react-dom": "19",
+    "@fontsource-variable/inter": "5",
+    "@fontsource-variable/source-serif-4": "5",
+    "react-markdown": "10",
+    "lucide-react": "^0.560.0"
+  },
+  "devDependencies": {
+    "typescript": "5",
+    "@types/react": "19",
+    "@types/node": "24",
+    "@types/react-dom": "19",
+    "tailwindcss": "4",
+    "@tailwindcss/postcss": "4",
+    "playwright": "1",
+    "@axe-core/playwright": "4"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

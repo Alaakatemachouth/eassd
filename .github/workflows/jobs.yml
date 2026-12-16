@@ -1,0 +1,42 @@
+name: Refresh opportunities
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: job-board
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            content
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Install the pinned browser library only
+        run: |
+          version=$(awk '/^      playwright:/{found=1;next} found && /version:/{print $2;exit}' pnpm-lock.yaml)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          npm install --prefix .importer --ignore-scripts --no-audit --no-fund "playwright@$version"
+          ln -s .importer/node_modules node_modules
+      - run: node refresh-jobs.mjs
+      - name: Publish changed listings or renew their freshness once a day
+        run: |
+          git fetch --depth=1 origin jobs
+          git show FETCH_HEAD:board.json > previous.json
+          if node -e 'const a=require("./previous.json"),b=require("./content/board.json"); process.exit(JSON.stringify(a.jobs)===JSON.stringify(b.jobs) && Date.now()-Date.parse(a.updated)<86400000 ? 0 : 1)'; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          blob=$(git hash-object -w content/board.json)
+          tree=$(printf '100644 blob %s\tboard.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -p FETCH_HEAD -m "[CF-Pages-Skip] Refresh opportunities")
+          git push origin "$commit:refs/heads/jobs"

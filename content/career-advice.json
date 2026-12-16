@@ -1,0 +1,30 @@
+{
+  "impact-without-a-paycheck": [
+    ["How to get a job", "career-guide/how-to-get-a-job/", "Learn how to show employers what you can do with evidence from volunteer work or a project you organised."],
+    ["How to identify your strengths", "articles/personal-strengths/", "Use feedback from people you’ve worked with to decide which skills to develop next."]
+  ],
+  "asymmetric-leverage": [
+    ["How to build a professional network", "career-guide/how-to-network/", "Find people who understand a decision and can introduce you to those responsible for it."],
+    ["Policy and political skills", "skills/political-bureaucratic/", "Explore how negotiation and coalition building can help you move from community advocacy into policy work."]
+  ],
+  "building-what-works": [
+    ["Should you start an organisation?", "career-reviews/founding-new-organisations/", "Compare starting a venture with joining a team that already serves the people you want to reach."],
+    ["How to avoid unintended harm", "articles/accidental-harm/", "Consider who could lose out if your idea succeeds and what you can check before expanding."]
+  ],
+  "beyond-prestige": [
+    ["Which jobs help you advance?", "career-guide/jobs-advance-career/", "Compare roles by the quality of supervision, the responsibilities you’ll take on and the skills you’ll practise."],
+    ["How to find a career that fits you", "career-guide/personal-fit/", "Consider how to test your fit for teaching, research or management before leaving your current role."]
+  ],
+  "power-and-responsibility": [
+    ["How to work on policy", "skills/political-bureaucratic/", "Compare ways to influence decisions through public administration, political leadership and advocacy."],
+    ["Where can you make the biggest contribution?", "articles/leverage/", "Ask which decisions your position lets you influence and what would happen without your involvement."]
+  ],
+  "ea-ssd": [
+    ["How to choose a problem to work on", "career-guide/choosing-a-world-problem/", "Compare the scale of different needs, the attention they receive and the chance of making progress."],
+    ["Which careers help the most people?", "career-guide/high-impact-careers/", "Explore how direct work, research, advocacy and giving can contribute to the same goal."]
+  ],
+  "diaspora": [
+    ["How to make a difference without changing jobs", "career-guide/how-anyone-can-have-an-impact/", "Compare giving, advocacy and helping others through your professional network."],
+    ["How to make a career plan", "career-guide/career-planning/", "Plan your next move around your responsibilities abroad and the contribution you want to make in South Sudan."]
+  ]
+}

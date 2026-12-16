@@ -1,0 +1,164 @@
+{
+  "topics": [
+    "Effective Altruism",
+    "Youth productivity and livelihoods",
+    "Career guidance",
+    "Economics and development",
+    "Science and technology",
+    "Frontier research",
+    "Artificial intelligence",
+    "Institutional capacity",
+    "Neglected problems in South Sudan"
+  ],
+  "articles": [
+    {
+      "slug": "impact-without-a-paycheck",
+      "title": "Impact Without a Paycheck",
+      "subtitle": "How to choose between volunteering, organising and lobbying for a change your community wants.",
+      "category": "Youth productivity and livelihoods",
+      "date": "2026-12-15",
+      "author": "EASSD",
+      "cover": "/career.svg",
+      "tags": [
+        "Youth productivity and livelihoods",
+        "South Sudan"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/impact-without-a-paycheck.mp4",
+      "sample": false,
+      "approved": true
+    },
+    {
+      "slug": "asymmetric-leverage",
+      "title": "Asymmetric Leverage",
+      "subtitle": "How to identify who can act, build support and take a local concern into national discussions.",
+      "category": "Institutional capacity",
+      "date": "2026-12-15",
+      "author": "EASSD",
+      "cover": "/doing-good.svg",
+      "tags": [
+        "Institutional capacity",
+        "South Sudan"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/asymmetric-leverage.mp4",
+      "sample": false,
+      "approved": true
+    },
+    {
+      "slug": "building-what-works",
+      "title": "Building What Actually Works",
+      "subtitle": "How founders can learn what people value and decide when a business or a change in policy could help most.",
+      "category": "Economics and development",
+      "date": "2026-12-15",
+      "author": "EASSD",
+      "cover": "/nile.svg",
+      "tags": [
+        "Economics and development",
+        "South Sudan"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/building-what-works.mp4",
+      "sample": false,
+      "approved": true
+    },
+    {
+      "slug": "beyond-prestige",
+      "title": "The Educated Class and Technocrats",
+      "subtitle": "How to decide where your professional skills can help most, from direct service to national advocacy.",
+      "category": "Institutional capacity",
+      "date": "2026-12-15",
+      "author": "EASSD",
+      "cover": "/languages.svg",
+      "tags": [
+        "Institutional capacity",
+        "South Sudan"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/beyond-prestige.mp4",
+      "sample": false,
+      "approved": true
+    },
+    {
+      "slug": "power-and-responsibility",
+      "title": "Power and Responsibility",
+      "subtitle": "A framework for choosing public priorities, persuading colleagues and checking what changes for residents.",
+      "category": "Institutional capacity",
+      "date": "2026-12-15",
+      "author": "EASSD",
+      "cover": "/doing-good.svg",
+      "tags": [
+        "Institutional capacity",
+        "South Sudan"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/power-and-responsibility.mp4",
+      "sample": false,
+      "approved": true
+    },
+    {
+      "slug": "ea-ssd",
+      "title": "EASSD",
+      "subtitle": "Foundations of Effective Altruism for South Sudan: Why Focusing on Home Is High-Impact Altruism",
+      "category": "Effective Altruism",
+      "date": "2026-12-14",
+      "author": "EASSD",
+      "cover": "/videos/south-sudan.jpg",
+      "tags": [
+        "South Sudan",
+        "Effective Altruism",
+        "Choosing priorities"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/south-sudan.mp4",
+      "sample": false,
+      "approved": true
+    },
+    {
+      "slug": "diaspora",
+      "title": "The Diaspora Multiplier",
+      "subtitle": "How South Sudanese Abroad Can Turn Wages, Working Systems, and Influence Into Massive Impact",
+      "category": "Economics and development",
+      "date": "2026-12-14",
+      "author": "EASSD",
+      "cover": "/videos/diaspora.jpg",
+      "tags": [
+        "South Sudan",
+        "Diaspora",
+        "Remittances"
+      ],
+      "references": [],
+      "audio": "",
+      "video": "/videos/diaspora.mp4",
+      "sample": false,
+      "approved": true
+    }
+  ],
+  "jobs": [],
+  "categories": [
+    "Jobs",
+    "Remote work",
+    "Internships",
+    "Scholarships",
+    "Fellowships",
+    "Research opportunities",
+    "Grants",
+    "Accelerators",
+    "Training programs"
+  ],
+  "events": [],
+  "projects": [
+    {
+      "title": "Language access study",
+      "description": "Compare translations of public notices with local reviewers. Proposed, awaiting community input.",
+      "approved": true
+    }
+  ],
+  "announcements": []
+}
