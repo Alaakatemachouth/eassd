@@ -5,6 +5,7 @@ import { base, pages } from "./data";
 import { Navigation } from "./interactive";
 export const metadata = {
   metadataBase: new URL(base),
+  verification: { google: "F5e0or0jcZCo2x54J4j_ontiZr0TWo16zvIj-Qr9OgQ" },
   title: { default: "Effective Altruism South Sudan", template: "%s | EASSD" },
   description:
     "Explore evidence, career paths and neglected problems with Effective Altruism South Sudan.",
