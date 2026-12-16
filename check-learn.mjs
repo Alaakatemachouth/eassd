@@ -13,6 +13,19 @@ try {
     await page.goto("/");
     const firstThree=["EASSD","The Diaspora Multiplier","Impact Without a Paycheck"];
     assert.deepEqual(await page.locator(".card h3").allTextContents(),firstThree);
+    for (const [label, file] of Object.entries({
+      Schooling:"schooling", Poverty:"poverty", Literacy:"literacy", Health:"life-expectancy"
+    })) {
+      const button = page.getByRole("button", {name:label, exact:true});
+      await button.click();
+      const link = page.locator(`.evidence a[href="/charts/${file}.png"]`);
+      await link.waitFor();
+      assert.equal(await button.getAttribute("aria-pressed"), "true");
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      const widths = await page.locator(".comparisons li > div").evaluateAll(rows=>rows.map(r=>r.clientWidth));
+      assert(widths.length >= 2 && widths.every(w=>w>0 && w===widths[0]));
+      assert((await page.request.head(await link.getAttribute("href"))).ok());
+    }
     for (const path of ["/learn","/learn?topic=Videos",...articles.filter(a=>a.video && !a.sample).map(a=>"/learn/"+a.slug)]){
       await page.goto(path);
       if (path.includes("?topic=Videos")) await page.locator("#videos").waitFor();

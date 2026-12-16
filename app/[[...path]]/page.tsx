@@ -11,6 +11,7 @@ import {
 import { LearnList, LiveJobs } from "../listing";
 import { Share, Film, OverviewPanel } from "../interactive";
 import { Interest } from "../interest";
+import { SouthSudanCharts } from "../south-sudan-charts";
 import collection from "../../content/videos.json";
 import careerAdvice from "../../content/career-advice.json";
 const videos = collection.filter(v => visible(v) && articles.some(a => a.video === "/videos/" + v.file + ".mp4"));
@@ -171,8 +172,9 @@ function Home() {
               <br /> the <em>most good?</em>
             </h1>
             <p>
-              We’re an independent community in South Sudan using evidence and
-              reason to find the most effective ways to improve lives.
+              We’re an independent community in South Sudan. We use evidence to
+              ask where our time, skills and money can do the most to reduce
+              poverty, improve learning and help people live longer.
             </p>
             <div className="flex flex-wrap gap-4">
               <a className="btn" href="/get-involved">
@@ -184,6 +186,7 @@ function Home() {
               </a>
             </div>
           </div>
+          <SouthSudanCharts />
         </div>
       </div>
       <div className="wrap home">
