@@ -34,22 +34,27 @@ export async function submitInterest(request: Request, base: string, inbox?: str
   requests.set(key, now + 30000);
   if (!inbox) return fail(503);
   const source = new URL("/get-involved", origin).href;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(),15000);
   try {
     const result = await fetch("https://formsubmit.co/ajax/" + inbox, {
-      method:"POST", signal:AbortSignal.timeout(15000),
-      headers:{"Content-Type":"application/json", Accept:"application/json", Referer:source},
+      method:"POST", signal:controller.signal,
+      headers:{"Content-Type":"application/json", Accept:"application/json", Referer:source, Origin:origin},
       body:JSON.stringify({
         _subject:"EASSD • " + data.kind, _url:source, _template:"table",
         name:values.Name, email, Request:data.kind,
         Details:Object.entries(values).slice(2).map(([k,v])=>k+" — "+v).join("\n"),
       }),
     });
-    const reply = await result.json();
+    const reply = await result.json().catch(()=>null);
+    if (!reply) return Response.json({ok:false, providerStatus:result.status},{status:502});
     if (result.ok && (reply.success === true || reply.success === "true") &&
         !/activat|confirm your email/i.test(reply.message || "")) return Response.json({ok:true});
     if (/activat|confirm your email/i.test(reply.message || "")) return fail(503);
   } catch {
-    // Avoid logging applicant information or the provider response.
+    return fail(controller.signal.aborted ? 504 : 502);
+  } finally {
+    clearTimeout(timer);
   }
   return fail(502);
 }
