@@ -48,6 +48,8 @@ try {
       assert.equal(await page.locator("video").count(),0);
       assert.equal(await page.locator(".card img, article > img").count(),0);
       if(path.includes("/learn/")){
+        // Let Next finish loading the overview controls before toggling native details.
+        await page.waitForLoadState("networkidle");
         const item=articles.find(a=>path==="/learn/"+a.slug);
         assert.equal(await page.locator("article details[open]").count(),0);
         await page.locator("article summary").click();
