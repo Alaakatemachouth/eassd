@@ -20,6 +20,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
+          package-manager-cache: false
       - name: Install the pinned browser library only
         run: |
           version=$(awk '/^      playwright:/{found=1;next} found && /version:/{print $2;exit}' pnpm-lock.yaml)
