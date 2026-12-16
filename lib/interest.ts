@@ -6,7 +6,7 @@ const fields = ["Name", "Reply email", "Interest", "Advice topic", "Skills and e
   "Introduction", "Message", "One-to-one meeting", "Preferred date", "Preferred time",
   "Time zone or city", "Other times", "Consent to follow up"];
 
-export async function submitInterest(request: Request, base: string, inbox?: string) {
+export async function submitInterest(request: Request, base: string, inbox?: string, browserDelivery = false) {
   const fail = (status: number) => Response.json({ok:false}, {status});
   const origin = new URL(base).origin;
   if (request.headers.get("origin") !== origin) return fail(403);
@@ -34,17 +34,19 @@ export async function submitInterest(request: Request, base: string, inbox?: str
   requests.set(key, now + 30000);
   if (!inbox) return fail(503);
   const source = new URL("/get-involved", origin).href;
+  const payload = {
+        _subject:"EASSD • " + data.kind, _url:source, _template:"table",
+        name:values.Name, email, Request:data.kind,
+        Details:Object.entries(values).slice(2).map(([k,v])=>k+" — "+v).join("\n"),
+      };
+  if (browserDelivery) return Response.json({ok:false,payload}, {headers:{"Cache-Control":"no-store"}});
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(),95000);
   try {
     const result = await fetch("https://formsubmit.co/ajax/" + inbox.trim(), {
       method:"POST", signal:controller.signal,
       headers:{"Content-Type":"application/json", Accept:"application/json", Referer:source, Origin:origin},
-      body:JSON.stringify({
-        _subject:"EASSD • " + data.kind, _url:source, _template:"table",
-        name:values.Name, email, Request:data.kind,
-        Details:Object.entries(values).slice(2).map(([k,v])=>k+" — "+v).join("\n"),
-      }),
+      body:JSON.stringify(payload),
     });
     const reply = await result.json().catch(()=>null);
     if (!reply) return Response.json({ok:false, providerStatus:result.status},{status:502});

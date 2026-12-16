@@ -1,7 +1,7 @@
 name: Refresh opportunities
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "9-59/15 * * * *"
   workflow_dispatch:
 permissions:
   contents: write

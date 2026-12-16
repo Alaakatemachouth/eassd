@@ -79,7 +79,19 @@ export function Interest() {
         method:"POST", headers:{"Content-Type":"application/json"},
         body:JSON.stringify({kind:title, ...Object.fromEntries(data)}),
       });
-      if (response.ok && (await response.json()).ok) {
+      const receipt = await response.json();
+      let delivered = response.ok && receipt.ok;
+      if (response.ok && receipt.payload) {
+        // Public FormSubmit form identifier, intended for use in the form action.
+        const delivery = await fetch("https://formsubmit.co/ajax/a4715683c331c0817ef1fa325dce1df1", {
+          method:"POST", headers:{"Content-Type":"application/json",Accept:"application/json"},
+          body:JSON.stringify(receipt.payload), signal:AbortSignal.timeout(115000),
+        });
+        const result = await delivery.json();
+        delivered = delivery.ok && (result.success === true || result.success === "true") &&
+          !/activat|confirm your email/i.test(result.message || "");
+      }
+      if (delivered) {
         setSent(true);
         focusPanel();
       } else if (response.status === 429) {
