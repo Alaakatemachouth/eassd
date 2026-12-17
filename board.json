@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-16T15:40:29.006Z",
+  "updated": "2026-12-17T16:20:38.751Z",
   "jobs": [
+    {
+      "title": "Technical AI Safety Project Sprint",
+      "organization": "BlueDot Impact",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "See employer",
+      "deadline": "2026-12-27",
+      "category": "Training programs",
+      "description": "Complete a 30-hour research or engineering project with guidance on how to contribute to AI safety.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=19783",
+      "apply": "https://bluedot.org/courses/technical-ai-safety-project?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Grant, Transformative AI Fund",
+      "organization": "Centre for Effective Altruism",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Multiple experience levels",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "Early-stage grants to individuals, new organizations, and existing organizations with new projects, addressing transformative AI, with a primary focus on reducing global catastrophic risks from advanced AI systems.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=20553",
+      "apply": "https://funds.effectivealtruism.org/funds/transformative-ai?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Student Partner",
+      "organization": "Giving What We Can",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "See employer",
+      "deadline": "2027-01-03",
+      "category": "Jobs",
+      "description": "In this role, you'll inspire students to pledge to donate income to high-impact charities and effective causes.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22053",
+      "apply": "https://www.givingwhatwecan.org/careers/student-partner?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
     {
       "title": "Community Manager, Community of Practice",
       "organization": "Black in AI Safety & Ethics",
@@ -209,34 +251,6 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=1513",
       "apply": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Data Scientist / Senior Data Scientist, AI Policy",
-      "organization": "SecureBio",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Junior (1-4 years experience) / Mid (5-9 years experience)",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "Lead data analysis for SecureBio’s policy research and public communications about biological risks associated with advanced AI.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=21903",
-      "apply": "https://securebio.org/careers/data-scientist-policy?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Expression of Interest, Outreach Copywriter",
-      "organization": "80,000 Hours",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Multiple experience levels",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "Write outreach materials that encourage readers to explore careers working on AI. This listing invites expressions of interest.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=21906",
-      "apply": "https://jobs.ashbyhq.com/80000hours/d095919b-1dd0-4aaa-9975-7828824d878a?utm_source=80kwebsite",
       "sample": false
     }
   ]
