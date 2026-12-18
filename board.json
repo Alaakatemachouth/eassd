@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T16:20:38.751Z",
+  "updated": "2026-12-18T16:53:15.474Z",
   "jobs": [
+    {
+      "title": "Digital Media Accelerator",
+      "organization": "Future of Life Institute",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Multiple experience levels",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "In this accelerator you'll produce content that raises awareness about AI developments and issues, particularly regarding AI safety and risk.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=16426",
+      "apply": "https://futureoflife.org/project/digital-media-accelerator/?utm_source=newsletter.futureoflife.org&utm_medium=newsletter&utm_campaign=future-of-life-institute-newsletter-one-big-beautiful-bill-banning-state-ai-laws",
+      "sample": false
+    },
     {
       "title": "Technical AI Safety Project Sprint",
       "organization": "BlueDot Impact",
@@ -101,7 +115,7 @@
     },
     {
       "title": "Community Manager, REDiaS",
-      "organization": "iaS – Seguridad de la IA",
+      "organization": "Inteligencia Artificial Segura",
       "location": "Remote, Global",
       "remote": true,
       "level": "See employer",
@@ -115,7 +129,7 @@
     },
     {
       "title": "Graphic Designer",
-      "organization": "iaS – Seguridad de la IA",
+      "organization": "Inteligencia Artificial Segura",
       "location": "Remote, Global",
       "remote": true,
       "level": "See employer",
@@ -125,20 +139,6 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22028",
       "apply": "https://aisafety.es/vacantes/diseno-grafico?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Short Video Editor",
-      "organization": "iaS – Seguridad de la IA",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Junior (1-4 years experience)",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "In this role, you'll edit and publish short videos documenting iaS's work and explaining AI risks in Spanish across social platforms and Substack.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=22027",
-      "apply": "https://aisafety.es/vacantes/redes-sociales?utm_source=80000hours&utm_medium=job-board",
       "sample": false
     },
     {
