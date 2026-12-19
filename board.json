@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:53:15.474Z",
+  "updated": "2026-12-19T00:17:45.696Z",
   "jobs": [
     {
       "title": "Digital Media Accelerator",
@@ -13,6 +13,20 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=16426",
       "apply": "https://futureoflife.org/project/digital-media-accelerator/?utm_source=newsletter.futureoflife.org&utm_medium=newsletter&utm_campaign=future-of-life-institute-newsletter-one-big-beautiful-bill-banning-state-ai-laws",
+      "sample": false
+    },
+    {
+      "title": "Operations Lead (UK)",
+      "organization": "Outcapped",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Mid (5-9 years experience)",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "In this role, you'll lead operations for several UK charities, CICs and other mission-driven clients working on AI safety and global development.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22076",
+      "apply": "https://www.outcapped.com/outcapped-careers/?ashby_jid=41304d98-b8d9-4d83-993b-4114a90fd1fa&utm_source=80000hours&utm_medium=job-board",
       "sample": false
     },
     {
@@ -237,20 +251,6 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=21949",
       "apply": "https://forms.gle/RBji4MKCmyUKtyHZ6?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Research Engineer",
-      "organization": "FAR AI",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Multiple experience levels",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "Implement machine learning algorithms at scale and use them to run research experiments.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=1513",
-      "apply": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board",
       "sample": false
     }
   ]
