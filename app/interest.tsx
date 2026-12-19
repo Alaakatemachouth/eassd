@@ -1,4 +1,5 @@
 "use client";
+import { formTarget } from "./form-target";
 
 import { useState, useRef } from "react";
 import { Users, HandHeart, BriefcaseBusiness, MessagesSquare, GraduationCap, UserPlus, Lightbulb, CheckCircle2, Mail } from "lucide-react";
@@ -82,8 +83,7 @@ export function Interest() {
       const receipt = await response.json();
       let delivered = response.ok && receipt.ok;
       if (response.ok && receipt.payload) {
-        // Public FormSubmit form identifier, intended for use in the form action.
-        const delivery = await fetch("https://formsubmit.co/ajax/a4715683c331c0817ef1fa325dce1df1", {
+        const delivery = await fetch(formTarget, {
           method:"POST", headers:{"Content-Type":"application/json",Accept:"application/json"},
           body:JSON.stringify(receipt.payload), signal:AbortSignal.timeout(115000),
         });

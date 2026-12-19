@@ -1,10 +1,10 @@
 # Effective Altruism South Sudan
 
-Use Node 24 and pnpm 11.25.0. Run pnpm install --frozen-lockfile and pnpm dev --port 3001. The local site uses http://127.0.0.1:3001. Set EASSD_INBOX in .env.local for local form delivery. Never commit addresses, private sources, drafts or secrets. Run pnpm test against the dev server with Edge on Windows or Chrome on Linux.
+Use Node 24 and pnpm 11.25.0. Run pnpm install --frozen-lockfile and pnpm dev --port 3001. The local site uses http://127.0.0.1:3001. The local site and Pages share the public FormSubmit identifier in app/form-target.ts. Never commit addresses, private sources, drafts or secrets. Run pnpm test against the dev server with Edge on Windows or Chrome on Linux.
 
 ## Cloudflare Pages Free
 
-Connect only this repository through the native GitHub integration. Use main for production, disable preview branches, framework None, build command pnpm run build:pages, output .pages/out. Set NODE_VERSION=24 and PNPM_VERSION=11.25.0. SITE_URL defaults to https://eassd.pages.dev and must match the assigned address. Configure EASSD_INBOX as an encrypted production secret. Production form handling uses functions/api/interest.ts and lib/interest.ts. Confirm FormSubmit activation after a domain change. The free Pages limit is 500 builds per month and 25 MiB per file. Only /api/interest invokes a Function. Keep Workers Free and avoid paid add-ons.
+Connect only this repository through the native GitHub integration. Use main for production, disable preview branches, framework None, build command pnpm run build:pages, output .pages/out. Set NODE_VERSION=24 and PNPM_VERSION=11.25.0. SITE_URL defaults to https://eassd.pages.dev and must match the assigned address. When changing the recipient, update app/form-target.ts and the expected destination in check-interest.mjs. Production form handling uses functions/api/interest.ts and lib/interest.ts. Confirm FormSubmit activation after a domain change. The free Pages limit is 500 builds per month and 25 MiB per file. Only /api/interest invokes a Function. Keep Workers Free and avoid paid add-ons.
 
 ## GitHub Actions
 

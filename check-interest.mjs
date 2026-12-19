@@ -11,11 +11,17 @@ try {
   assert(!(await (await p.request.get(base+"/sitemap.xml")).text()).includes("frontier-corps"));
   await p.goto(base+"/frontier-corps");
   await p.waitForURL(base+"/get-involved");
-  let submissions=0, data, fail=false;
+  let submissions=0, deliveries=0, data, fail=false;
+  await p.route("https://formsubmit.co/**", route=>{
+    assert.equal(route.request().url(), "https://formsubmit.co/ajax/b9a500996adc713920d7a5ba2b9abd1c");
+    assert.equal(route.request().postDataJSON().Request, data.kind);
+    deliveries++;
+    return route.fulfill({json:{success:true}});
+  });
   await p.route("**/api/interest", route=>{
     submissions++;
     data=route.request().postDataJSON();
-    return route.fulfill({status:fail?502:200,json:{ok:!fail}});
+    return route.fulfill({status:fail?502:200,json:fail?{ok:false}:{payload:{Request:data.kind}}});
   });
   const options = p.locator(".involve-options button");
   const field = name => p.locator('form [name="'+name+'"]');
@@ -56,8 +62,10 @@ try {
           assert.equal(await field("Name").inputValue(),"Example");
           fail=false;
         }
+        const previousDeliveries=deliveries;
         await submit.click();
         await p.getByText("Request submitted",{exact:true}).waitFor();
+        assert.equal(deliveries,previousDeliveries+1);
         assert.equal(data["Reply email"],"test@example.org");
         assert.equal(data["Time zone or city"]==="Juba",i===2 || i===3);
         if(i===2) assert.equal(data["Open to volunteering"],"Yes");

@@ -1,3 +1,5 @@
+import { formTarget } from "../app/form-target";
+
 const requests = new Map<string, number>();
 const kinds = ["Join the community", "Volunteer", "Find paid work", "Request one-to-one advice",
   "Become a career advisor", "Recommend an advisor", "Make an introduction", "Share a recommendation"];
@@ -6,7 +8,7 @@ const fields = ["Name", "Reply email", "Interest", "Advice topic", "Skills and e
   "Introduction", "Message", "One-to-one meeting", "Preferred date", "Preferred time",
   "Time zone or city", "Other times", "Consent to follow up"];
 
-export async function submitInterest(request: Request, base: string, inbox?: string, browserDelivery = false) {
+export async function submitInterest(request: Request, base: string, browserDelivery = false) {
   const fail = (status: number) => Response.json({ok:false}, {status});
   const origin = new URL(base).origin;
   if (request.headers.get("origin") !== origin) return fail(403);
@@ -32,7 +34,6 @@ export async function submitInterest(request: Request, base: string, inbox?: str
   const key = email.toLowerCase();
   if (requests.has(key) || requests.size >= 40) return fail(429);
   requests.set(key, now + 30000);
-  if (!inbox) return fail(503);
   const source = new URL("/get-involved", origin).href;
   const payload = {
         _subject:"EASSD • " + data.kind, _url:source, _template:"table",
@@ -43,7 +44,7 @@ export async function submitInterest(request: Request, base: string, inbox?: str
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(),95000);
   try {
-    const result = await fetch("https://formsubmit.co/ajax/" + inbox.trim(), {
+    const result = await fetch(formTarget, {
       method:"POST", signal:controller.signal,
       headers:{"Content-Type":"application/json", Accept:"application/json", Referer:source, Origin:origin},
       body:JSON.stringify(payload),
