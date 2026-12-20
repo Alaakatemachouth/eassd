@@ -164,28 +164,22 @@ function Home() {
   return (
     <>
       <div className="hero">
-        <div className="wrap">
+        <div className="river">
+          <div className="wrap">
+            <h1>How can we do <em>the most good?</em></h1>
+            <Action to="get-involved">Join our community</Action>
+          </div>
+        </div>
+        <div className="wrap outlook">
           <div className="intro">
-            <b className="eyebrow">Effective Altruism South Sudan</b>
-            <h1>
-              How can we do
-              <br /> the <em>most good?</em>
-            </h1>
+            <h2>South Sudan in numbers</h2>
             <p>
               South Sudan can realise its potential through the choices we make
               together, from our homes and communities to the national parliament.
               At EASSD, we use evidence to ask how each of us can help more
               children learn, more families escape poverty and more people live longer.
             </p>
-            <div className="flex flex-wrap gap-4">
-              <a className="btn" href="/get-involved">
-                Join our community <ArrowRight size={18} />
-              </a>
-              <a className="btn outlineBtn" href="/learn">
-                <BookOpen size={18} />
-                Explore ideas
-              </a>
-            </div>
+            <Action to="learn">Explore ideas</Action>
           </div>
           <SouthSudanCharts />
         </div>

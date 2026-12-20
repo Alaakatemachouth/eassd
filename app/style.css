@@ -68,8 +68,8 @@ button {
 }
 .brand {
   gap: 10px;
-  font: 700 20px/1.08 var(--serif);
-  letter-spacing: -0.6px;
+  font: 660 19px/1.12 "Inter Variable", Arial, sans-serif;
+  letter-spacing: -0.8px;
   white-space: nowrap;
 }
 .brand strong {
@@ -80,15 +80,18 @@ button {
 header {
   position: relative;
   z-index: 2;
-  border-bottom: 1px solid #122d3c15;
+  background: white;
+  color: #151d27;
+  box-shadow: 0 1px #122d3c12;
 }
 header .row {
-  height: 88px;
+  width: min(94%, 1440px);
+  height: 84px;
 }
 nav {
-  gap: clamp(17px, 2vw, 34px);
-  font-size: 14px;
-  font-weight: 550;
+  gap: clamp(18px, 2.2vw, 40px);
+  font-size: clamp(15px, 1.18vw, 18px);
+  font-weight: 580;
 }
 nav a:not(.btn) {
   padding: 10px 0;
@@ -124,8 +127,9 @@ button {
   padding: 14px 22px;
 }
 nav .btn {
-  padding: 11px 17px;
-  font-size: 14px;
+  padding: 11px 19px;
+  font-size: inherit;
+  background: #1e3049;
 }
 .outlineBtn {
   border: 1px solid var(--teal);
@@ -154,22 +158,44 @@ nav .btn {
   outline: 3px solid #a7590c;
   outline-offset: 4px;
 }
-.hero { background: #faf9f3; }
-.hero .wrap {
+.river {
+  display: flex;
+  min-height: clamp(400px, 40vw, 710px);
+  padding-block: 68px;
+  background: #243d55 url("/ripples.webp") 50% 70% / cover;
+  color: white;
+}
+.river .wrap { width: min(78%, 1160px); }
+.river h1 {
+  font: 540 clamp(60px, 6.6vw, 114px)/1.06 "Inter Variable", Arial, sans-serif;
+  letter-spacing: -.062em;
+  margin: 0 0 clamp(26px, 3vw, 46px);
+}
+.river em {
+  display: block;
+  color: inherit;
+  font: italic 370 1.08em/1.08 var(--serif);
+  letter-spacing: -.055em;
+}
+.river .action {
+  font-size: clamp(16px, 1.3vw, 20px);
+  color: white;
+  min-height: 44px;
+}
+.river a:focus-visible { outline-color: white; }
+.outlook {
   display: grid;
-  grid-template-columns: 1.07fr 1fr;
-  gap: 4%;
-  align-items: center;
-  padding-block: clamp(36px, 4vw, 64px);
+  grid-template-columns: .95fr 1.05fr;
+  gap: 8%;
+  padding-block: clamp(48px, 5vw, 82px);
+  border-bottom: 1px solid var(--line);
 }
-.evidence {
-  background: white;
-  border: 1px solid #cededb;
-  box-shadow: 0 10px 30px #10304009;
-  border-radius: 14px;
-  padding: 0 clamp(18px, 2vw, 30px);
-  min-width: 0;
+.hero h2, .home h2 {
+  font-family: "Inter Variable", Arial, sans-serif;
+  font-weight: 550;
+  letter-spacing: -.05em;
 }
+.evidence { min-width: 0; }
 .indicators {
   display: flex;
   justify-content: space-between;
@@ -178,7 +204,7 @@ nav .btn {
 .indicators button {
   font-size: clamp(13px, 1.1vw, 15px);
   color: #526573;
-  padding: 15px 3px 12px;
+  padding: 8px 3px 12px;
   border-bottom: 3px solid transparent;
 }
 .indicators button[aria-pressed=true] {
@@ -235,9 +261,7 @@ nav .btn {
 .comparisons li:nth-last-child(2):first-child > div > div,
 .comparisons li:nth-child(2):last-child > div > div { height: 24px; }
 .evidence p {
-  border-left: 3px solid #ce9237;
-  padding-left: 14px;
-  font: 550 18px/1.32 var(--serif);
+  font: 520 17px/1.48 "Inter Variable", Arial, sans-serif;
   color: var(--ink);
   margin: 20px 0;
 }
@@ -261,12 +285,11 @@ nav .btn {
   .evidence figcaption { flex-direction: column; align-items: start; gap: 8px; }
 }
 @media (max-width: 800px) {
-  .hero .wrap { grid-template-columns: minmax(0,1fr); padding-top: 0; gap: 32px; }
+  .outlook { grid-template-columns: minmax(0,1fr); gap: 32px; }
   .evidence figcaption { margin: 16px 0; }
   .comparisons { grid-template-columns: 6rem 1fr max-content; column-gap: 6px; }
 }
 @media (max-width: 390px) {
-  .evidence { padding-inline: 12px; }
   .indicators button { font-size: 12px; padding-inline: 0; }
 }
 b,
@@ -308,12 +331,6 @@ h1 {
   font-size: clamp(44px, 4.6vw, 70px);
   margin: 20px 0;
 }
-.intro h1 {
-  font-size: clamp(54px, 5.35vw, 81px);
-  line-height: 1.045;
-  letter-spacing: -0.045em;
-  margin: 24px 0;
-}
 em {
   color: var(--teal);
   font-family: Georgia, serif;
@@ -335,8 +352,8 @@ article p {
   max-width: 760px;
 }
 .intro p {
-  max-width: min(93%, 525px);
-  margin: 0 0 32px;
+  max-width: 525px;
+  margin: 24px 0;
 }
 .home,
 .inside {
@@ -382,6 +399,14 @@ h3 {
   flex: 1;
   padding: var(--inset);
 }
+.home .learn-card {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  border-top: 1px solid var(--line);
+  --inset: 22px 0;
+}
+.home .read-row .btn { background: none; color: var(--teal); padding-inline: 0; }
 .read-row {
   display: flex;
   flex-wrap: wrap;
@@ -653,7 +678,7 @@ fieldset label {
     font-size: 13px;
   }
 }
-@media (max-width: 1060px) {
+@media (max-width: 959px) {
   .toggle {
     display: flex;
     padding: 12px;
@@ -675,14 +700,8 @@ fieldset label {
     max-height: 80vh;
     overflow: auto;
   }
-  .intro .btn {
-    padding: 12px;
-  }
   .cards {
     gap: 18px;
-  }
-  .intro p {
-    max-width: 85%;
   }
 }
 @media (max-width: 800px) {
@@ -698,13 +717,16 @@ fieldset label {
   .wrap {
     width: 89%;
   }
-  .intro {
-    width: 100%;
-    padding: 46px 0 0;
+  .river {
+    min-height: clamp(360px, 85vw, 450px);
+    background-position: 61% center;
+    background-image: linear-gradient(110deg, #0f273f8c, #0f273f22), url("/ripples.webp");
+    padding-block: 64px 100px;
   }
-  .intro h1 {
-    font-size: clamp(41px, 10.7vw, 68px);
-    margin: 18px 0;
+  .river .wrap { width: 89%; }
+  .river h1 {
+    font-size: clamp(36px, 12vw, 72px);
+    margin-bottom: 18px;
   }
   .intro p {
     max-width: 560px;
@@ -714,14 +736,6 @@ fieldset label {
   .eyebrow {
     font-size: 10px;
     letter-spacing: 1.4px;
-  }
-  .intro .flex {
-    gap: 10px;
-  }
-  .intro .btn {
-    font-size: 13px;
-    gap: 6px;
-    padding: 12px 10px;
   }
   .home,
   .inside {
