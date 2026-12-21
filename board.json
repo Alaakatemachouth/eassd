@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-21T06:23:40.414Z",
+  "updated": "2026-12-21T15:58:55.959Z",
   "jobs": [
+    {
+      "title": "Course, AGI Strategy",
+      "organization": "BlueDot Impact",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Multiple experience levels",
+      "deadline": "2027-01-03",
+      "category": "Jobs",
+      "description": "In this course, you'll get an in-depth introduction to AI development, its possible outcomes and strategies for steering it toward better futures.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22079",
+      "apply": "https://bluedot.org/courses/agi-strategy?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Intern (Summer 2027)",
+      "organization": "Effective Institutions Project",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Junior (1-4 years experience)",
+      "deadline": "2027-01-25",
+      "category": "Internships",
+      "description": "In this internship, you'll work on strategic research questions and grant investigations that are core to EIP's 2027 priorities as a philanthropic advisor.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22096",
+      "apply": "https://effectiveinstitutionsproject.org/open_position/2027-summer-internship/?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
     {
       "title": "Digital Media Accelerator",
       "organization": "Future of Life Institute",
@@ -223,34 +251,6 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=21949",
       "apply": "https://forms.gle/RBji4MKCmyUKtyHZ6?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Research Engineer",
-      "organization": "FAR AI",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Multiple experience levels",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "Implement machine learning algorithms at scale and use them to run research experiments.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=1513",
-      "apply": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Data Scientist / Senior Data Scientist, AI Policy",
-      "organization": "SecureBio",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Junior (1-4 years experience) / Mid (5-9 years experience)",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "Lead data analysis for SecureBio’s policy research and public communications about biological risks associated with advanced AI.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=21903",
-      "apply": "https://securebio.org/careers/data-scientist-policy?utm_source=80000hours&utm_medium=job-board",
       "sample": false
     }
   ]
