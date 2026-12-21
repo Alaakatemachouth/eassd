@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:27:59.947Z",
+  "updated": "2026-12-21T06:23:40.414Z",
   "jobs": [
     {
       "title": "Digital Media Accelerator",
@@ -69,34 +69,6 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22053",
       "apply": "https://www.givingwhatwecan.org/careers/student-partner?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Community Manager, Community of Practice",
-      "organization": "Black in AI Safety & Ethics",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "See employer",
-      "deadline": "2026-12-20",
-      "category": "Jobs",
-      "description": "In this role, you'll own day-to-day engagement in BASE Research's Community of Practice, a network of over 1,200 members.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=22012",
-      "apply": "https://docs.google.com/document/d/1k5zloiBOMgtDWNNUfM_yBzflBjKElUfTnBUwhd6enYU/edit?tab=t.cpvyiwgpe8du&utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Generalist, Programs and Operations",
-      "organization": "Black in AI Safety & Ethics",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "See employer",
-      "deadline": "2026-12-20",
-      "category": "Jobs",
-      "description": "In this role, you'll handle operational support across BASE's programs, managing varied tasks that keep the organisation running.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=22011",
-      "apply": "https://docs.google.com/document/d/1k5zloiBOMgtDWNNUfM_yBzflBjKElUfTnBUwhd6enYU/edit?tab=t.0&utm_source=80000hours&utm_medium=job-board",
       "sample": false
     },
     {
@@ -251,6 +223,34 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=21949",
       "apply": "https://forms.gle/RBji4MKCmyUKtyHZ6?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Research Engineer",
+      "organization": "FAR AI",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Multiple experience levels",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "Implement machine learning algorithms at scale and use them to run research experiments.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=1513",
+      "apply": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b?embed=js&utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Data Scientist / Senior Data Scientist, AI Policy",
+      "organization": "SecureBio",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Junior (1-4 years experience) / Mid (5-9 years experience)",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "Lead data analysis for SecureBio’s policy research and public communications about biological risks associated with advanced AI.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=21903",
+      "apply": "https://securebio.org/careers/data-scientist-policy?utm_source=80000hours&utm_medium=job-board",
       "sample": false
     }
   ]
