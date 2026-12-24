@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:37:34.642Z",
+  "updated": "2026-12-24T09:56:28.577Z",
   "jobs": [
     {
       "title": "SPAR Fellowship",
@@ -237,6 +237,20 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22040",
       "apply": "https://www.unjournal.org/research-fellow?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Research Scientist",
+      "organization": "Reciprocal Research",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Mid (5-9 years experience)",
+      "deadline": "2027-01-30",
+      "category": "Jobs",
+      "description": "In this role, you'll design and run experiments on frontier AI systems investigating AI cognition and consciousness.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22004",
+      "apply": "https://reciprocalresearch.org/careers/research-scientist?utm_source=80000hours&utm_medium=job-board",
       "sample": false
     }
   ]
