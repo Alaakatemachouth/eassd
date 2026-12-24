@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T09:56:28.577Z",
+  "updated": "2026-12-24T17:10:01.836Z",
   "jobs": [
+    {
+      "title": "Biosecurity Course",
+      "organization": "BlueDot Impact",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "See employer",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "This course teaches how to prevent, detect and respond to pandemic threats and identify where you can contribute.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=19752",
+      "apply": "https://bluedot.org/courses/biosecurity?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
     {
       "title": "SPAR Fellowship",
       "organization": "Kairos",
