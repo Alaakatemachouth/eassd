@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:07:33.051Z",
+  "updated": "2026-12-28T08:09:14.065Z",
   "jobs": [
     {
       "title": "Biosecurity Course",
@@ -142,20 +142,6 @@
       "sample": false
     },
     {
-      "title": "Technical AI Safety Project Sprint",
-      "organization": "BlueDot Impact",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "See employer",
-      "deadline": "2026-12-27",
-      "category": "Training programs",
-      "description": "Complete a 30-hour research or engineering project with guidance on how to contribute to AI safety.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=19783",
-      "apply": "https://bluedot.org/courses/technical-ai-safety-project?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
       "title": "Grant, Transformative AI Fund",
       "organization": "Centre for Effective Altruism",
       "location": "Remote, Global",
@@ -265,6 +251,20 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22004",
       "apply": "https://reciprocalresearch.org/careers/research-scientist?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Program Manager, SparkWell",
+      "organization": "Anti Entropy",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Junior (1-4 years experience)",
+      "deadline": "2027-01-10",
+      "category": "Jobs",
+      "description": "In this role, you'll support early-stage AI safety, biosecurity, global health and animal welfare projects through Anti Entropy's fiscal sponsorship program.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=21996",
+      "apply": "https://docs.google.com/document/d/14tEpbpiaUUfeCtQEUkndGCEGZ6i45LSDMzCk5gEfcZY/edit?tab=t.0&utm_source=80000hours&utm_medium=job-board",
       "sample": false
     }
   ]
