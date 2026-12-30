@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-29T17:46:38.103Z",
+  "updated": "2026-12-30T18:39:45.617Z",
   "jobs": [
+    {
+      "title": "Career Development and Transition Funding",
+      "organization": "Coefficient Giving",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "See employer",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "Funding supports various activities, including graduate study, unpaid internships, and independent study related to mitigating AI or biological risks.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=6173",
+      "apply": "https://www.openphilanthropy.org/career-development-and-transition-funding/?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Multi-Agent Security Fellowship, Mediterranean AI",
+      "organization": "Euro-Mediterranean Network for AI Governance",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "See employer",
+      "deadline": "2027-01-15",
+      "category": "Fellowships",
+      "description": "In this 16-week fellowship, you'll collaborate in a pod with a mentor and 2–3 fellow researchers on multi-agent AI safety in the Mediterranean.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22189",
+      "apply": "https://euromedai.org/en/medmas/?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
     {
       "title": "Growth Manager",
       "organization": "Successif",
@@ -237,34 +265,6 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22096",
       "apply": "https://effectiveinstitutionsproject.org/open_position/2027-summer-internship/?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Digital Media Accelerator",
-      "organization": "Future of Life Institute",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Multiple experience levels",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "In this accelerator you'll produce content that raises awareness about AI developments and issues, particularly regarding AI safety and risk.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=16426",
-      "apply": "https://futureoflife.org/project/digital-media-accelerator/?utm_source=newsletter.futureoflife.org&utm_medium=newsletter&utm_campaign=future-of-life-institute-newsletter-one-big-beautiful-bill-banning-state-ai-laws",
-      "sample": false
-    },
-    {
-      "title": "Operations Lead (UK)",
-      "organization": "Outcapped",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Mid (5-9 years experience)",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "In this role, you'll lead operations for several UK charities, CICs and other mission-driven clients working on AI safety and global development.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=22076",
-      "apply": "https://www.outcapped.com/outcapped-careers/?ashby_jid=41304d98-b8d9-4d83-993b-4114a90fd1fa&utm_source=80000hours&utm_medium=job-board",
       "sample": false
     }
   ]
