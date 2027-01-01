@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:14:40.685Z",
+  "updated": "2027-01-01T09:48:57.357Z",
   "jobs": [
     {
       "title": "Career Development and Transition Funding",
@@ -27,6 +27,20 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22189",
       "apply": "https://euromedai.org/en/medmas/?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "AI Governance Taskforce (Spring 2027)",
+      "organization": "Arcadia Impact",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Mid (5-9 years experience) / Senior (10+ years experience)",
+      "deadline": "2027-01-25",
+      "category": "Jobs",
+      "description": "In this programme, you'll spend 12 weeks on governance research focused on reducing catastrophic risks from frontier AI.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22176",
+      "apply": "https://www.arcadiaimpact.org/aigt?utm_source=80000hours&utm_medium=job-board",
       "sample": false
     },
     {
@@ -58,20 +72,6 @@
       "sample": false
     },
     {
-      "title": "AI Governance Taskforce (Spring 2027)",
-      "organization": "Arcadia Impact",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Mid (5-9 years experience) / Senior (10+ years experience)",
-      "deadline": "2027-01-25",
-      "category": "Jobs",
-      "description": "In this programme, you'll spend 12 weeks on governance research focused on reducing catastrophic risks from frontier AI.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=22176",
-      "apply": "https://www.arcadiaimpact.org/aigt?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
       "title": "Request for Proposals, New Alignment Datasets",
       "organization": "Sampura Research",
       "location": "Remote, Global",
@@ -100,34 +100,6 @@
       "sample": false
     },
     {
-      "title": "AI Safety Research Fellowship (2027)",
-      "organization": "Peer-Driven Research Initiative for Safety Methodologies",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "See employer",
-      "deadline": "2027-01-08",
-      "category": "Fellowships",
-      "description": "In this 16-week remote fellowship, you'll carry an AI safety research project from question to paper submission in a team of four to five.",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=22158",
-      "apply": "https://prism-research.org/?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
-      "title": "Technical AI Safety Upskilling Resources",
-      "organization": "80,000 Hours",
-      "location": "Remote, Global",
-      "remote": true,
-      "level": "Multiple experience levels",
-      "deadline": "",
-      "category": "Jobs",
-      "description": "Sometimes, our advising team speaks to people who have enthusiasm for technical AI safety and a related skill set but need concrete ideas for how to enter the field. This list was developed in consultation with our advisors…",
-      "eligibility": "Check location restrictions and qualifications with the employer",
-      "source": "https://jobs.80000hours.org/?jobPk=16512",
-      "apply": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/?utm_source=80000hours&utm_medium=job-board",
-      "sample": false
-    },
-    {
       "title": "Associate Program Officer, Transformative AI Fund",
       "organization": "Centre for Effective Altruism",
       "location": "Remote, Global",
@@ -153,6 +125,34 @@
       "eligibility": "Check location restrictions and qualifications with the employer",
       "source": "https://jobs.80000hours.org/?jobPk=22163",
       "apply": "https://sparai.org/senior-fellows/?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "AI Safety Research Fellowship (2027)",
+      "organization": "Peer-Driven Research Initiative for Safety Methodologies",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "See employer",
+      "deadline": "2027-01-08",
+      "category": "Fellowships",
+      "description": "In this 16-week remote fellowship, you'll carry an AI safety research project from question to paper submission in a team of four to five.",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=22158",
+      "apply": "https://prism-research.org/?utm_source=80000hours&utm_medium=job-board",
+      "sample": false
+    },
+    {
+      "title": "Technical AI Safety Upskilling Resources",
+      "organization": "80,000 Hours",
+      "location": "Remote, Global",
+      "remote": true,
+      "level": "Multiple experience levels",
+      "deadline": "",
+      "category": "Jobs",
+      "description": "Sometimes, our advising team speaks to people who have enthusiasm for technical AI safety and a related skill set but need concrete ideas for how to enter the field. This list was developed in consultation with our advisors…",
+      "eligibility": "Check location restrictions and qualifications with the employer",
+      "source": "https://jobs.80000hours.org/?jobPk=16512",
+      "apply": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/?utm_source=80000hours&utm_medium=job-board",
       "sample": false
     },
     {
